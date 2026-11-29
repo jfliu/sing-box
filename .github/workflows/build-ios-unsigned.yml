@@ -28,7 +28,7 @@ jobs:
       - name: Build iOS App without codesign
         run: |
           xcodebuild -project clients/apple/sing-box.xcodeproj \
-            -scheme sing-box \
+            -scheme SFI \
             -configuration Release \
             -sdk iphoneos \
             -derivedDataPath build \
